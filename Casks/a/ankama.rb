@@ -1,11 +1,11 @@
 cask "ankama" do
-  version "3.15.18"
+  version "3.15.20"
   sha256 :no_check
 
-  url "https://launcher.cdn.ankama.com/installers/production/Ankama%20Launcher-Setup.dmg"
+  url "https://launcher.cdn.ankama.com/installers/production/Ankama%20Launcher-Setup-x64.dmg"
   name "Ankama Launcher"
   desc "Video game launcher"
-  homepage "https://www.ankama.com/en/launcher"
+  homepage "https://www.ankama.com/en/launcher", browsed: "2026-11-29"
 
   livecheck do
     url "https://launcher.cdn.ankama.com/installers/production/latest-mac.yml"
