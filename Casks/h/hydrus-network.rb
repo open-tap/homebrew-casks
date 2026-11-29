@@ -7,16 +7,10 @@ cask "hydrus-network" do
   desc "Booru-style media tagger"
   homepage "https://hydrusnetwork.github.io/hydrus/"
 
-  # The `disable!` call overwrites the `deprecation_reason` and livecheck will
-  # continue checking this cask (as the reason is `:fails_gatekeeper_check`).
-  # This manually skips the cask as a workaround.
-  livecheck do
-    skip "discontinued"
-  end
-
   # Version 636 was the last version with a macOS app (see:
   # https://github.com/hydrusnetwork/hydrus/releases/tag/v636).
   deprecate! date: "2025-09-03", because: :discontinued
+  disable! date: "2026-11-29", because: :discontinued
 
   depends_on :macos
 
