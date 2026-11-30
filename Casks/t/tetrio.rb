@@ -1,9 +1,19 @@
 cask "tetrio" do
   arch arm: "arm64", intel: "x86"
 
-  version "10"
-  sha256 arm:   "3db2bd5c4ca7a628b7e69e8341888f6da44ce20b8f6b359de4de03af63b81f6e",
+  sha256 arm:   "9aea8bd4650cdbb5dd3f3785a587ce8d7bee0fb5748b946c20c7316f79e6c26f",
          intel: "238323e9863b2b0a4b936b59d3611da94c67c525bfdef08ce09ed817308b12e3"
+
+  on_arm do
+    version "11"
+
+    depends_on macos: :ventura
+  end
+  on_intel do
+    version "10"
+
+    depends_on :macos
+  end
 
   url "https://tetr.io/about/desktop/builds/#{version}/TETR.IO%20Setup%20#{arch}.dmg"
   name "TETR.IO"
@@ -14,8 +24,6 @@ cask "tetrio" do
     url "https://tetr.io/about/desktop/"
     regex(%r{href=.*builds/(\d+)/TETR\.IO[. _-]Setup[. _-]#{arch}\.dmg}i)
   end
-
-  depends_on :macos
 
   app "TETR.IO.app"
 
