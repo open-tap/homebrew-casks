@@ -7,13 +7,6 @@ cask "aifun" do
   desc "AI chat and painting app"
   homepage "https://getaifun.com/"
 
-  livecheck do
-    url "https://static.aifun.kapokcloud.com/updater/updater.json"
-    strategy :json do |json|
-      json["version"]&.sub("v", "")
-    end
-  end
-
   disable! date: "2026-12-01", because: :unreachable
 
   auto_updates true
