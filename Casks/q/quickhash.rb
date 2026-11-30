@@ -44,6 +44,8 @@ cask "quickhash" do
     run "/usr/bin/xattr", args: ["-r", "-d", "com.apple.quarantine", "{{staged_path}}"]
   end
 
+  uninstall quit: "www.Quickhash-GUI.org"
+
   zap trash: [
     "~/.Quickhash-GUI",
     "~/Library/Saved Application State/www.Quickhash-GUI.org.savedState",
