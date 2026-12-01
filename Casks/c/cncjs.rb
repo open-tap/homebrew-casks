@@ -1,6 +1,6 @@
 cask "cncjs" do
-  version "1.14.0"
-  sha256 "0031fdc2ca35ff522397ce1b622e63a7f58d8fd026028333bc66e16a363c7763"
+  version "1.14.2"
+  sha256 "30839d4c42df583a17293d2c7d65d4c78d84e03132cb7c405ebc4f102d10e7cf"
 
   url "https://github.com/cncjs/cncjs/releases/download/v#{version}/cncjs-app-#{version}-macos-arm64.dmg"
   name "CNSjs"
