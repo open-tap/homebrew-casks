@@ -19,6 +19,7 @@ cask "uvtools" do
     end
 
     zap trash: [
+      "~/Library/Application Support/UVtools",
       "~/Library/Preferences/com.UVtools.plist",
       "~/Library/Saved Application State/com.UVtools.savedState",
     ]
