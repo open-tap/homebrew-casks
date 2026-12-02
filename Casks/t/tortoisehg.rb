@@ -1,6 +1,6 @@
 cask "tortoisehg" do
-  version "7.0.1"
-  sha256 "3d182c25ae5873d4f3886839e0768eb4dc84588f3a0f89bc5d61890b5e7a01b1"
+  version "7.2.5"
+  sha256 "c1efe017c134a99665bfb755c357fd8e0f72d3ed409a7281c5158ff11e883764"
 
   url "https://www.mercurial-scm.org/release/tortoisehg/macos/TortoiseHg-#{version}-mac-x64-qt5.dmg"
   name "TortoiseHg"
@@ -19,6 +19,8 @@ cask "tortoisehg" do
   postflight_steps do
     run "/usr/bin/xattr", args: ["-r", "-d", "com.apple.quarantine", "{{staged_path}}"]
   end
+
+  uninstall quit: "org.pythonmac.tortoisehg.thg"
 
   zap trash: "~/.config/tortoisehg.org"
 
