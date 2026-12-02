@@ -1,9 +1,9 @@
 cask "xpra" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "7.0,0"
-  sha256 arm:   "44429e46ff8db7c9baee90536291f59b247e4bd0ed663b2d5fff1aa76df13c91",
-         intel: "a95c67f3b7e53b5b068878a712640ac6f60b9cb1aee363e245a71764522616b7"
+  version "7.0.1,0"
+  sha256 arm:   "72a84d6dabedec10278ad5455ff011fcd5af6093fc91b7c9bcc7c499ccd43f4c",
+         intel: "44cff96fff25aa6528d8d1a655aaccd70dc149ea638f1b253c5d7164e66389b4"
 
   url "https://xpra.org/dists/MacOS/#{arch}/Xpra-#{arch}-#{version.csv.first}-r#{version.csv.second}.dmg"
   name "Xpra"
