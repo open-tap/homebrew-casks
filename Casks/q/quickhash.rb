@@ -36,7 +36,8 @@ cask "quickhash" do
   end
 
   depends_on :macos
-  container nested: "Quickhash-GUI_#{version.csv.second}.dmg"
+  # Update the date manually when updating the version.
+  container nested: "Quickhash-GUI_01112023.dmg"
 
   app "Quickhash-GUI.app"
 
