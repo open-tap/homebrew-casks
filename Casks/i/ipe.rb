@@ -1,11 +1,11 @@
 cask "ipe" do
   arch arm: "arm", intel: "intel"
 
-  version "7.2.29"
-  sha256 arm:   "25afb5d6bd0f4f51e27823d86de470d6caa7600e8ee5111f633fa10879904b8c",
-         intel: "8bfb970614be423f1bf716217be3db6faa4676c5fa55a51ef81a2e3c6d6edc4d"
+  version "7.3.1"
+  sha256 arm:   "0f0ed3459812aaf3798de2efac35051381a989df076b584d35f95b977bb5243c",
+         intel: "314f0c13dd55b8cff294773ace4e559c0f245ab9975919d07f388653d8175d68"
 
-  url "https://github.com/otfried/ipe/releases/download/v#{version}/ipe-#{version}-mac-#{arch}.dmg"
+  url "https://github.com/otfried/ipe/releases/download/#{version}/ipe-#{version}-mac-#{arch}.dmg"
   name "Ipe"
   desc "Drawing editor for creating figures in PDF format"
   homepage "https://ipe.otfried.org/"
