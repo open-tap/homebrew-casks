@@ -1,6 +1,6 @@
 cask "cellprofiler" do
-  version "4.2.8"
-  sha256 "bb9bf8e90cb0271453ec3e77d5f55e923a0d98485d99bde4a877130978efc52c"
+  version "4.2.9"
+  sha256 "cd55f2b565b5cc39e90c767a58d86fa37538c29a1169120af581c1421fd3ca64"
 
   url "https://github.com/CellProfiler/CellProfiler/releases/download/v#{version}/CellProfiler-macOS-#{version}.zip"
   name "CellProfiler"
@@ -20,6 +20,8 @@ cask "cellprofiler" do
     run "/usr/bin/xattr", args: ["-r", "-d", "com.apple.quarantine", "{{staged_path}}"]
   end
 
+  uninstall quit: "org.cellprofiler.CellProfiler"
+
   zap trash: [
     "~/Library/Caches/org.cellprofiler.CellProfiler",
     "~/Library/Preferences/CellProfilerLocal.cfg",
@@ -27,8 +29,4 @@ cask "cellprofiler" do
     "~/Library/Saved Application State/org.cellprofiler.CellProfiler.savedState",
     "~/Library/Webkit/org.cellprofiler.CellProfiler",
   ]
-
-  caveats do
-    requires_rosetta
-  end
 end
