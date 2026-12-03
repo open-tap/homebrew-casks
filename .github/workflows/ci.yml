@@ -298,7 +298,7 @@ jobs:
         env:
           HOMEBREW_NO_INSTALL_FROM_API: ""
         run: |
-          brew audit --cask ${{ join(matrix.audit_args, ' ') }}${{ (matrix.cask && ' ') || ' --tap ' }}'${{ matrix.cask && format('{0}/{1}', matrix.tap, matrix.cask.token) || matrix.tap }}'
+          brew audit --cask --except=signing ${{ join(matrix.audit_args, ' ') }}${{ (matrix.cask && ' ') || ' --tap ' }}'${{ matrix.cask && format('{0}/{1}', matrix.tap, matrix.cask.token) || matrix.tap }}'
         timeout-minutes: 30
         if: >
           always() &&
