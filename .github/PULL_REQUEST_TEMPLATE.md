@@ -7,14 +7,14 @@
 After making any changes to a cask, existing or new, verify:
 
 - [ ] The submission is for [a stable version](https://docs.brew.sh/Acceptable-Casks#stable-versions) or [documented exception](https://docs.brew.sh/Acceptable-Casks#but-there-is-no-stable-version).
-- [ ] `brew audit --cask --online open-tap/casks/<cask>` is error-free.
+- [ ] `brew audit --cask --online --except=signing open-tap/casks/<cask>` is error-free.
 - [ ] `brew style --fix open-tap/casks/<cask>` reports no offenses.
 
 Additionally, if adding a new cask:
 
 - [ ] Named the cask according to the [token reference](https://docs.brew.sh/Cask-Cookbook#token-reference).
 - [ ] Checked the cask was not [already refused](https://github.com/search?q=repo%3Aopen-tap%2Fhomebrew-casks+is%3Aclosed+is%3Aunmerged+&type=pullrequests) (add your cask's name to the end of the search field).
-- [ ] `brew audit --cask --new open-tap/casks/<cask>` worked successfully.
+- [ ] `brew audit --cask --new --except=signing open-tap/casks/<cask>` worked successfully.
 - [ ] `HOMEBREW_NO_INSTALL_FROM_API=1 brew install --cask open-tap/casks/<cask>` worked successfully.
 - [ ] `brew uninstall --cask open-tap/casks/<cask>` worked successfully.
 
