@@ -1,6 +1,6 @@
 cask "anich" do
-  version "1.5.28"
-  sha256 "4454b8cfef67db0f0a93bd7f718f83365f1e6e443dab23ca24a9243772fda936"
+  version "1.5.29"
+  sha256 "3f164f3bee14237e2f8f2eb86215723886ce8529e0dc8356d9db96250478d036"
 
   url "https://github.com/Sle2p/AniCh/releases/download/#{version}/anich-macos-#{version}.dmg"
   name "AniCh"
