@@ -8,7 +8,7 @@ cask "wine-stable" do
   url "https://github.com/Gcenx/macOS_Wine_builds/releases/download/#{version}/wine-stable-#{version}-macos-x64.tar.xz"
   name "WineHQ-stable"
   desc "Compatibility layer to run Windows applications"
-  homepage "https://wiki.winehq.org/MacOS"
+  homepage "https://gitlab.winehq.org/wine/wine/-/wikis/MacOS"
 
   # Not every GitHub release provides a `wine-stable` file, so we check multiple
   # recent releases instead of only the "latest" release.
