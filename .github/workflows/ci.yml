@@ -9,7 +9,7 @@ on:
   workflow_dispatch:
     inputs:
       casks:
-        description: List of casks to audit (comma-separated)
+        description: List of casks to audit (space-separated)
         required: true
       skip_install:
         description: Skip installation of casks
