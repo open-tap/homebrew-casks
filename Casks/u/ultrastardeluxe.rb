@@ -21,7 +21,8 @@ cask "ultrastardeluxe" do
   uninstall quit: "org.ultrastardeluxe.ultrastardeluxe"
 
   zap trash: [
-    "~/Library/Application Support/UltraStarDeluxe1.3",
     "~/Library/Application Support/UltraStar Deluxe",
+    "~/Library/Application Support/UltraStarDeluxe1.3",
     "~/Library/Logs/UltraStar Deluxe",
-  ]end
+  ]
+end
