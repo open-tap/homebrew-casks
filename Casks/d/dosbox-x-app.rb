@@ -37,6 +37,7 @@ cask "dosbox-x-app" do
 
   zap trash: [
     "~/Library/Preferences/com.dosbox-x.plist",
+    "~/Library/Preferences/DOSBox-X #{version} Preferences",
     "~/Library/Preferences/mapper-dosbox-x.map",
   ]
 end
