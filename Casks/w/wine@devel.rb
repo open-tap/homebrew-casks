@@ -8,7 +8,7 @@ cask "wine@devel" do
   url "https://github.com/Gcenx/macOS_Wine_builds/releases/download/#{version}/wine-devel-#{version}-macos-x64.tar.xz"
   name "WineHQ-devel"
   desc "Compatibility layer to run Windows applications"
-  homepage "https://wiki.winehq.org/MacOS"
+  homepage "https://gitlab.winehq.org/wine/wine/-/wikis/MacOS"
 
   # Not every GitHub release provides a `wine-devel` file, so we check multiple
   # recent releases instead of only the "latest" release.
