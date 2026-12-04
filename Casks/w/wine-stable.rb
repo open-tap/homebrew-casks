@@ -5,10 +5,10 @@ cask "wine-stable" do
   # Current winehq packages are deprecated and these are packages from
   # the new maintainers that will eventually be pushed to Winehq.
   # See https://www.winehq.org/pipermail/wine-devel/2021-July/191504.html
-  url "https://github.com/Gcenx/macOS_Wine_builds/releases/download/#{version}/wine-stable-#{version}-osx64.tar.xz"
+  url "https://github.com/Gcenx/macOS_Wine_builds/releases/download/#{version}/wine-stable-#{version}-macos-x64.tar.xz"
   name "WineHQ-stable"
   desc "Compatibility layer to run Windows applications"
-  homepage "https://wiki.winehq.org/MacOS"
+  homepage "https://gitlab.winehq.org/wine/wine/-/wikis/MacOS"
 
   # Not every GitHub release provides a `wine-stable` file, so we check multiple
   # recent releases instead of only the "latest" release.
@@ -34,7 +34,7 @@ cask "wine-stable" do
     "wine@devel",
     "wine@staging",
   ]
-  depends_on cask: "gstreamer-runtime"
+  depends_on cask: "open-tap/casks/gstreamer-runtime"
   depends_on :macos
 
   app "Wine Stable.app"

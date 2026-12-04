@@ -5,10 +5,10 @@ cask "wine@staging" do
   # Current winehq packages are deprecated and these are packages from
   # the new maintainers that will eventually be pushed to Winehq.
   # See https://www.winehq.org/pipermail/wine-devel/2021-July/191504.html
-  url "https://github.com/Gcenx/macOS_Wine_builds/releases/download/#{version.major_minor}/wine-staging-#{version}-osx64.tar.xz"
+  url "https://github.com/Gcenx/macOS_Wine_builds/releases/download/#{version.major_minor}/wine-staging-#{version}-macos-x64.tar.xz"
   name "WineHQ-staging"
   desc "Compatibility layer to run Windows applications"
-  homepage "https://wiki.winehq.org/MacOS"
+  homepage "https://gitlab.winehq.org/wine/wine/-/wikis/MacOS"
 
   # Not every GitHub release provides a `wine-staging` file, so we check multiple
   # recent releases instead of only the "latest" release.
