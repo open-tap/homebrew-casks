@@ -8,7 +8,7 @@ cask "wine@staging" do
   url "https://github.com/Gcenx/macOS_Wine_builds/releases/download/#{version.major_minor}/wine-staging-#{version}-macos-x64.tar.xz"
   name "WineHQ-staging"
   desc "Compatibility layer to run Windows applications"
-  homepage "https://wiki.winehq.org/MacOS"
+  homepage "https://gitlab.winehq.org/wine/wine/-/wikis/MacOS"
 
   # Not every GitHub release provides a `wine-staging` file, so we check multiple
   # recent releases instead of only the "latest" release.
