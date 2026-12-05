@@ -18,10 +18,12 @@ cask "postbird" do
     run "/usr/bin/xattr", args: ["-r", "-d", "com.apple.quarantine", "{{staged_path}}"]
   end
 
+  uninstall launchctl: "application.org.paxa.postbird.3602293.3602479.68FBE1A5-F631-4AFA-9A1E-1E06E96D41A3",
+            quit:      "org.paxa.postbird"
+
   zap trash: [
     "~/Library/Application Support/Postbird",
     "~/Library/Preferences/com.electron.postbird.plist",
     "~/Library/Saved Application State/com.electron.postbird.savedState",
   ]
-
 end
