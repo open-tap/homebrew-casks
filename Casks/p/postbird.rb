@@ -1,13 +1,16 @@
 cask "postbird" do
-  version "0.8.4"
-  sha256 "d9ac960e0c48fab31b0662c726a3eb373794c14dd49651fa533ca3c1c67c67be"
+  arch arm: "arm64", intel: "x64"
 
-  url "https://github.com/Paxa/postbird/releases/download/#{version}/Postbird-#{version}.dmg"
+  version "0.9.2"
+  sha256 arm:   "d9ff6a3ea3a4002f7e3b77363aee365e75ca8b27a4128e868ef4fa571574bbc7",
+         intel: "eb1e70b36aa19ce5b55452ea1a89e24d6795b570ca35d975c7ab88ef28d034d3"
+
+  url "https://github.com/Paxa/postbird/releases/download/v#{version}/Postbird-macos-#{arch}.dmg"
   name "Postbird"
   desc "Open-source PostgreSQL GUI client"
   homepage "https://github.com/Paxa/postbird"
 
-  depends_on :macos
+  depends_on macos: :sonoma
 
   app "Postbird.app"
 
@@ -21,7 +24,4 @@ cask "postbird" do
     "~/Library/Saved Application State/com.electron.postbird.savedState",
   ]
 
-  caveats do
-    requires_rosetta
-  end
 end
