@@ -1,9 +1,9 @@
 cask "ultrastardeluxe" do
   arch arm: "ARM", intel: "x86"
 
-  version "2026.11.0"
-  sha256 arm:   "0cb2edf3789c5951bebde53d648149527822d1ca12e344947638f866dde57362",
-         intel: "95047cf8c3b3f18e98a99dbb73482f16f9a8fee747af6ec0dd8c0e434154f508"
+  version "2026.12.0"
+  sha256 arm:   "b0e8b6009eb8f18553798d7a322c7b5170a2bfe1d1e4929d1d6f36e4af8bd975",
+         intel: "1623b8b89661d476918a29d9e08c80452d6d334560fc62e64a043eaabe3985e5"
 
   url "https://github.com/UltraStar-Deluxe/USDX/releases/download/v#{version}/UltraStarDeluxe-mac-#{arch}-#{version}.dmg"
   name "UltraStar Deluxe"
