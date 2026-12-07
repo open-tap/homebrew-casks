@@ -20,6 +20,8 @@ cask "brewtarget" do
     run "/usr/bin/xattr", args: ["-r", "-d", "com.apple.quarantine", "{{staged_path}}"]
   end
 
+  uninstall quit: "beer.brewtarget.Brewtarget"
+
   zap trash: [
     "~/Library/Preferences/brewtarget",
     "~/Library/Preferences/com.brewtarget.Brewtarget.plist",
