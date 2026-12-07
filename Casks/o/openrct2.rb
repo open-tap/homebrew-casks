@@ -17,6 +17,8 @@ cask "openrct2" do
     run "/usr/bin/xattr", args: ["-r", "-d", "com.apple.quarantine", "{{staged_path}}"]
   end
 
+  uninstall quit: "io.openrct2.OpenRCT2"
+
   zap trash: [
     "~/Library/Application Support/CrashReporter/OpenRCT2*",
     "~/Library/Application Support/OpenRCT2",
