@@ -1,9 +1,9 @@
 cask "postbird" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.9.2"
-  sha256 arm:   "d9ff6a3ea3a4002f7e3b77363aee365e75ca8b27a4128e868ef4fa571574bbc7",
-         intel: "eb1e70b36aa19ce5b55452ea1a89e24d6795b570ca35d975c7ab88ef28d034d3"
+  version "0.9.3"
+  sha256 arm:   "fc44cbc9a4715bfdc34e0105dd7a0e57398a6c3490c3ac3d6f8f79a888a74b52",
+         intel: "d302134434416c89bd0d17c4c8c654edc874e7dd5c783cb830c0d2f60954a5f1"
 
   url "https://github.com/Paxa/postbird/releases/download/v#{version}/Postbird-macos-#{arch}.dmg"
   name "Postbird"
