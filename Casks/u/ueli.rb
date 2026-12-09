@@ -10,6 +10,8 @@ cask "ueli" do
   desc "Keystroke launcher"
   homepage "https://ueli.app/"
 
+  deprecate! date: "2026-12-10", because: :discontinued
+
   depends_on macos: :monterey
 
   app "Ueli.app"
