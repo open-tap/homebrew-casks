@@ -12,7 +12,7 @@ cask "ueli" do
 
   deprecate! date: "2026-12-10", because: :discontinued
 
-  depends_on macos: :monterey
+  depends_on macos: :ventura
 
   app "Ueli.app"
 
