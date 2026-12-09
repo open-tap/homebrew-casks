@@ -22,6 +22,8 @@ cask "encryptme" do
     run "/usr/bin/xattr", args: ["-r", "-d", "com.apple.quarantine", "{{staged_path}}"]
   end
 
+  uninstall quit: "com.bourgeoisbits.cloak"
+
   zap trash: [
     "~/Library/Application Support/com.bourgeoisbits.cloak.agent",
     "~/Library/Caches/com.bourgeoisbits.cloak.agent",
