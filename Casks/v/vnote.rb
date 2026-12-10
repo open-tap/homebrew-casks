@@ -32,7 +32,6 @@ cask "vnote" do
   zap trash: [
     "~/Library/Application Support/VNote",
     "~/Library/Preferences/com.vnotex.vnote.plist",
-    "~/Library/Preferences/VNote",
   zap trash: [
     "~/Library/Application Support/VNote",
     "~/Library/Preferences/com.vnotex.vnote.plist",
