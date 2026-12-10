@@ -11,9 +11,9 @@ cask "appium-inspector" do
     end
   end
   on_ventura :or_newer do
-    version "2026.11.5"
-    sha256 arm:   "6b8783e8f080d17e0417f807b9e0bc3575b0c7483f8f69b7269979db4128689c",
-           intel: "83a3a3d2eeb4470ebc2c9395d4087e1f7e55afd428a0c553b324abaee1a5a9cf"
+    version "2026.12.1"
+    sha256 arm:   "724a83a44d40799099e20e7a747962fb442c26dd119ac20979d631285e6f5fba",
+           intel: "07f84f35f8eca689efe7768784ad4007f39ff1c4aaf9aee1a57668d095abcc6d"
 
     # Not every GitHub release provides a file for macOS, so we check multiple
     # recent releases instead of only the "latest" release.
