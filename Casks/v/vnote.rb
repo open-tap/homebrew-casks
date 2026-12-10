@@ -1,5 +1,5 @@
 cask "vnote" do
-  version "4.17.0"
+  version "4.17.1"
 
   on_monterey :or_older do
     sha256 "cc4f501603e6add059f5b22576160354711def92d8a6ef3a8754c5f258ccef97"
