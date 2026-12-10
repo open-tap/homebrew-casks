@@ -30,9 +30,10 @@ cask "vnote" do
   end
 
   zap trash: [
-    "~/Library/Application Support/VNote",
-    "~/Library/Caches/VNote*",
-    "~/Library/Preferences/*.vnote.plist",
-    "~/Library/Preferences/VNote",
-  ]
+        "~/Library/Application Support/VNote",
+        "~/Library/Caches/VNote*",
+        "~/Library/Preferences/*.vnote.plist",
+        "~/Library/Preferences/VNote",
+      ],
+      rmdir: "~/Documents/vnote_notebook"
 end
