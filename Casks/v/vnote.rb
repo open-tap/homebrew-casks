@@ -1,13 +1,13 @@
 cask "vnote" do
-  version "4.16.1"
+  version "4.17.1"
 
   on_monterey :or_older do
-    sha256 "110cd4df598241b0d8951dc5a719bbc4809d732bd80b68326092956c3a0d79e1"
+    sha256 "cc4f501603e6add059f5b22576160354711def92d8a6ef3a8754c5f258ccef97"
 
     url "https://github.com/vnotex/vnote/releases/download/v#{version}/VNote-#{version}-mac-universal-macos12.dmg"
   end
   on_ventura :or_newer do
-    sha256 "265347a4469a6f1fede83c45559a9ec5a6b869d33505729e77be2fb18598a070"
+    sha256 "a4a554266cdb095cf4e039b7b9b2c53e59044f2075ae53a017c980683b6d1476"
 
     url "https://github.com/vnotex/vnote/releases/download/v#{version}/VNote-#{version}-mac-universal.dmg"
   end
@@ -30,8 +30,10 @@ cask "vnote" do
   end
 
   zap trash: [
-    "~/Library/Application Support/VNote",
-    "~/Library/Preferences/com.vnotex.vnote.plist",
-    "~/Library/Preferences/VNote",
-  ]
+        "~/Library/Application Support/VNote",
+        "~/Library/Caches/VNote*",
+        "~/Library/Preferences/*.vnote.plist",
+        "~/Library/Preferences/VNote",
+      ],
+      rmdir: "~/Documents/vnote_notebook"
 end
