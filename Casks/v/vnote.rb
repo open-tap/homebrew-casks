@@ -2,12 +2,12 @@ cask "vnote" do
   version "4.17.0"
 
   on_monterey :or_older do
-    sha256 "3b78ee6036497ba3f707f0ae09dd29d92e1987d2a48c2d103f5d0b0ba895f280"
+    sha256 "cc4f501603e6add059f5b22576160354711def92d8a6ef3a8754c5f258ccef97"
 
     url "https://github.com/vnotex/vnote/releases/download/v#{version}/VNote-#{version}-mac-universal-macos12.dmg"
   end
   on_ventura :or_newer do
-    sha256 "b8f9e33085da5fd4ee8c931b0ab12117eee2de12f11a2e2b52f9a617b1b89f85"
+    sha256 "a4a554266cdb095cf4e039b7b9b2c53e59044f2075ae53a017c980683b6d1476"
 
     url "https://github.com/vnotex/vnote/releases/download/v#{version}/VNote-#{version}-mac-universal.dmg"
   end
