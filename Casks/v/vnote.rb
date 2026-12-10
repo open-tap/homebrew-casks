@@ -33,5 +33,12 @@ cask "vnote" do
     "~/Library/Application Support/VNote",
     "~/Library/Preferences/com.vnotex.vnote.plist",
     "~/Library/Preferences/VNote",
+  zap trash: [
+    "~/Library/Application Support/VNote",
+    "~/Library/Preferences/com.vnotex.vnote.plist",
+    "~/Library/Preferences/fun.vnote.vnote.plist",
+    "~/Library/Preferences/VNote",
+    "~/Library/Caches/VNote*",
+    "~/Documents/vnote_notebook",
   ]
 end
