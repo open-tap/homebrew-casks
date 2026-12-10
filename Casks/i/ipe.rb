@@ -1,9 +1,9 @@
 cask "ipe" do
   arch arm: "arm", intel: "intel"
 
-  version "7.3.1"
-  sha256 arm:   "0f0ed3459812aaf3798de2efac35051381a989df076b584d35f95b977bb5243c",
-         intel: "314f0c13dd55b8cff294773ace4e559c0f245ab9975919d07f388653d8175d68"
+  version "7.3.2"
+  sha256 arm:   "e3d884a6abfa0e8a4d9dd4e8e2355f0d2f9b35aec8d867c31a483b58b76fbcb6",
+         intel: "f24ab7ba92761c2f7091c02446ec865d1e2cbd0becb0f2b823853b5c1bbd7f05"
 
   url "https://github.com/otfried/ipe/releases/download/#{version}/ipe-#{version}-mac-#{arch}.dmg"
   name "Ipe"
