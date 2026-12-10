@@ -1,9 +1,9 @@
 cask "ipepresenter" do
   arch arm: "arm", intel: "intel"
 
-  version "7.3.1"
-  sha256 arm:   "2c0bc0655e9d30a322ce29b25fb09ef7803f2a2018d90030b9a3498cb1fe0c0d",
-         intel: "01606530b2875a2eda56addc0cd8a72f5b613378c5c4b1811127b3296835ad37"
+  version "7.3.2"
+  sha256 arm:   "e2fa4360e9eccc4cad39889d8d79946411faed97c57d32967ba0e970f7cd777c",
+         intel: "1e94132811d32bf134cb94ad7199ce4dd2f501b82a2631cf832c936d6124309e"
 
   url "https://github.com/otfried/ipe/releases/download/#{version}/ipepresenter-#{version}-mac-#{arch}.dmg"
   name "IpePresenter"
