@@ -1,9 +1,9 @@
 cask "betterbird" do
   arch arm: "-arm64"
 
-  version "153.8.0esr-bb14"
-  sha256 arm:   "15fdb22870162602ba4ce792a27fe1002116e33a9f1b26679ef59dd875f9e3aa",
-         intel: "bfbf27818fe55a74a8889135678d04c5129cea1c06080b122757f95a16a7b592"
+  version "153.9.0esr-bb15"
+  sha256 arm:   "9b6302babbdd0988145fa3e9d099d1149aab7e9e12ad57ebcd725ca4c9ad5a0f",
+         intel: "3c6940b9419f2904339c0768423c04dd4bf89e8728e93ab69b78a2a08cc7077a"
 
   url "https://www.betterbird.eu/downloads/MacDiskImage/betterbird-#{version}.en-US.mac#{arch}.dmg"
   name "Betterbird"
@@ -24,6 +24,8 @@ cask "betterbird" do
   postflight_steps do
     run "/usr/bin/xattr", args: ["-r", "-d", "com.apple.quarantine", "{{staged_path}}"]
   end
+
+  uninstall quit: "eu.betterbird.betterbird"
 
   zap trash: [
     "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/org.mozilla.betterbird.sfl*",
