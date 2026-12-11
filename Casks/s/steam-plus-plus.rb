@@ -1,8 +1,12 @@
 cask "steam-plus-plus" do
-  version "3.2.0"
-  sha256 "b688605848bc94f6b63a967d6a5bccffff9d462172ced674980ab5e4828d12d8"
+  arch arm: "arm64", intel: "x64"
 
-  url "https://github.com/BeyondDimension/SteamTools/releases/download/#{version}/Steam++_v#{version}_macos.dmg"
+  version "3.4.0"
+  sha256 arm:   "751156c66d55ac5bc59ca42ba5dc956c99879e635efd10d799022aa718efa716",
+         intel: "3abf3933bd13560bf958d98c88bad66db093cda3cc5328b02bea5e6420ce0add"
+
+  url "https://github.com/BeyondDimension/SteamTools/releases/download/#{version}/Steam++_v#{version}_osx_#{arch}_aot.dmg"
+  name "Watt Toolkit"
   name "Steam++"
   desc "Steam helper tools"
   homepage "https://steampp.net/"
