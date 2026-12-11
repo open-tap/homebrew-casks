@@ -25,7 +25,7 @@ cask "mpv-app" do
   end
 
   name "mpv"
-  desc "Media player based on MPlayer and mplayer2"
+  desc "Command line media player based on MPlayer and mplayer2"
   homepage "https://mpv.io/"
 
   livecheck do
