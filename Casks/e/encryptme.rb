@@ -25,11 +25,10 @@ cask "encryptme" do
   uninstall quit: "com.bourgeoisbits.cloak"
 
   zap trash: [
-    "~/Library/Application Support/com.bourgeoisbits.cloak.agent",
-    "~/Library/Caches/com.bourgeoisbits.cloak.agent",
-    "~/Library/HTTPStorages/com.bourgeoisbits.cloak.agent",
-    "~/Library/HTTPStorages/com.bourgeoisbits.cloak.agent.binarycookies",
-    "~/Library/Preferences/com.bourgeoisbits.cloak.agent.plist",
+    "~/Library/Application Support/com.bourgeoisbits.cloak*",
+    "~/Library/Caches/com.bourgeoisbits.cloak*",
+    "~/Library/HTTPStorages/com.bourgeoisbits.cloak.agent*",
+    "~/Library/Preferences/com.bourgeoisbits.cloak*.plist",
     "~/Library/WebKit/com.bourgeoisbits.cloak.agent",
   ]
 end
