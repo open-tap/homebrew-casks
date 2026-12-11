@@ -26,7 +26,9 @@ cask "keyboardholder" do
     "~/Library/Caches/cn.leaves.KeyboardHolder",
     "~/Library/Caches/com.plausiblelabs.crashreporter.data/cn.leaves.KeyboardHolder",
     "~/Library/Containers/cn.leaves.KeyboardHolderLaunchHelper",
+    "~/Library/HTTPStorages/cn.leaves.KeyboardHolder",
     "~/Library/Logs/cn.leaves.KeyboardHolder",
+    "~/Library/Logs/KeyboardHolder",
     "~/Library/Preferences/cn.leaves.KeyboardHolder.plist",
   ]
 end
