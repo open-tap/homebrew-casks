@@ -45,6 +45,7 @@ cask "mpv-app" do
 
   zap trash: [
     "~/.config/mpv",
+    "~/Library/Caches/io.mpv",
     "~/Library/Logs/mpv.log",
     "~/Library/Preferences/io.mpv.plist",
     "~/Library/Preferences/mpv.plist",
