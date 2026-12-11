@@ -27,7 +27,7 @@ cask "encryptme" do
   zap trash: [
     "~/Library/Application Support/com.bourgeoisbits.cloak*",
     "~/Library/Caches/com.bourgeoisbits.cloak*",
-    "~/Library/HTTPStorages/com.bourgeoisbits.cloak.agent*",
+    "~/Library/HTTPStorages/com.bourgeoisbits.cloak*",
     "~/Library/Preferences/com.bourgeoisbits.cloak*.plist",
     "~/Library/WebKit/com.bourgeoisbits.cloak.agent",
   ]
