@@ -9,3 +9,4 @@
 * [小杜](https://github.com/KIMI888UI)
 * [Yukai Chou](https://github.com/muzimuzhi)
 * [Fidel Yin](https://github.com/Fidelxyz)
+* [tradespite](https://github.com/tradespite)
