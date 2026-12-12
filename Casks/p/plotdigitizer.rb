@@ -2,7 +2,7 @@ cask "plotdigitizer" do
   version "2.6.12b"
   sha256 "ea547e274744cac653dcddd299fcc876c4522f922d663febaded88752efc3a7f"
 
-  url "https://downloads.sourceforge.net/project/plotdigitizer/plotdigitizer/#{version}/PlotDigitizer_MacOS.dmg"
+  url "https://sourceforge.net/projects/plotdigitizer/files/plotdigitizer/#{version}/PlotDigitizer_MacOS.dmg"
   name "Plot Digitizer"
   desc "Digitize scanned plots of functional data"
   homepage "https://plotdigitizer.sourceforge.net/"
@@ -19,6 +19,8 @@ cask "plotdigitizer" do
   postflight_steps do
     run "/usr/bin/xattr", args: ["-r", "-d", "com.apple.quarantine", "{{staged_path}}"]
   end
+
+  uninstall quit: "jahuwaldt.PlotDigitizer"
 
   zap :not_required
 end
