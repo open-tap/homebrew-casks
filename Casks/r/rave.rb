@@ -22,9 +22,9 @@ cask "rave" do
   end
 
   zap trash: [
+    "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/io.rave.desktop.sfl*",
     "~/Library/Application Support/Rave",
-    "~/Library/Caches/io.rave.desktop",
-    "~/Library/Caches/io.rave.desktop.ShipIt",
+    "~/Library/Caches/io.rave.desktop*",
     "~/Library/Caches/rave-desktop-updater",
     "~/Library/HTTPStorages/io.rave.desktop",
     "~/Library/Logs/Rave",
