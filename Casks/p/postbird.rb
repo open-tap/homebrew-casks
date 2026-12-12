@@ -23,7 +23,8 @@ cask "postbird" do
 
   zap trash: [
     "~/Library/Application Support/Postbird",
-    "~/Library/Preferences/com.electron.postbird.plist",
+    "~/Library/Preferences/*.postbird.plist",
     "~/Library/Saved Application State/com.electron.postbird.savedState",
+    "~/Library/WebKit/org.paxa.postbird",
   ]
 end
