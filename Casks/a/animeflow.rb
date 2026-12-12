@@ -1,13 +1,13 @@
 cask "animeflow" do
-  version "2.7.1"
-  sha256 "e60bfe24f1f1f6a058b0cb9f64eb4f7ec55f1ec9e0e76ecb92cd100573f259c5"
+  version "2.8.0"
+  sha256 "7ddbcea5a6b8f99d4c22454219ae01fca783224ea3e4145d3fe0ee8e36c36e30"
 
   url "https://github.com/openAnimeFlow/AnimeFlow/releases/download/v#{version}/AnimeFlow-macos-#{version}.dmg"
   name "AnimeFlow"
   desc "Anime player with Bangumi sync and danmaku"
   homepage "https://web.ligg.top/"
 
-  depends_on macos: :monterey
+  depends_on macos: :sonoma
 
   app "anime_flow.app"
 
