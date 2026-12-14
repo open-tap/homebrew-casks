@@ -23,6 +23,8 @@ cask "davmail-app" do
     run "/usr/bin/xattr", args: ["-r", "-d", "com.apple.quarantine", "{{staged_path}}"]
   end
 
+  uninstall launchctl: "application.java.*"
+
   zap trash: [
     "~/.davmail.properties",
     "~/Library/Logs/DavMail",
