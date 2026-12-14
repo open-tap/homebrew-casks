@@ -24,11 +24,13 @@ cask "gisto" do
   end
 
   zap trash: [
+    "~/Library/Application Support/com.gisto#{version.major}.app",
     "~/Library/Application Support/Gisto",
-    "~/Library/Caches/com.gistoapp.gisto2",
+    "~/Library/Caches/com.gisto#{version.major}.app",
+    "~/Library/Caches/com.gistoapp.gisto#{version.major}",
     "~/Library/Logs/Gisto",
-    "~/Library/Preferences/com.gistoapp.gisto2.helper.plist",
-    "~/Library/Preferences/com.gistoapp.gisto2.plist",
-    "~/Library/Saved Application State/com.gistoapp.gisto2.savedState",
+    "~/Library/Preferences/com.gistoapp.gisto*.plist",
+    "~/Library/Saved Application State/com.gistoapp.gisto#{version.major}.savedState",
+    "~/Library/WebKit/com.gisto#{version.major}.app",
   ]
 end
