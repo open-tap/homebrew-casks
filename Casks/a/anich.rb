@@ -1,13 +1,13 @@
 cask "anich" do
-  version "1.5.29"
-  sha256 "3f164f3bee14237e2f8f2eb86215723886ce8529e0dc8356d9db96250478d036"
+  version "1.5.30"
+  sha256 "c389474422ba7593de17d5cab2183623b0c763a8fe551f26635a8a908cbe20eb"
 
   url "https://github.com/Sle2p/AniCh/releases/download/#{version}/anich-macos-#{version}.dmg"
   name "AniCh"
   desc "Anime player with danmaku and super-resolution"
   homepage "https://github.com/Sle2p/AniCh"
 
-  depends_on :macos
+  depends_on macos: :monterey
 
   app "anich.app"
 
