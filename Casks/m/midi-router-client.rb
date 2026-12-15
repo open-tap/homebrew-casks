@@ -8,8 +8,8 @@ cask "midi-router-client" do
     end
   end
   on_golden_gate :or_newer do
-    version "2.45.0"
-    sha256 "eab6052931f7157ffd29e28781e87cc70fa3e51174757ae7f73d6d35efae808a"
+    version "2.46.0"
+    sha256 "efd21a70c3c9f490634f03d3abab1cbc850dddf15ee42ccf7bc10fcf3a3e09bb"
 
     livecheck do
       url :url
