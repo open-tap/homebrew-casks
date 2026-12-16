@@ -7,6 +7,11 @@ cask "pass-simple" do
   desc "GUI for pass cli util"
   homepage "https://sourceforge.net/projects/pass-simple/"
 
+  livecheck do
+    url :url
+    regex(%r{url=.*?/pass-simple[._-]v?(\d+(?:\.\d+)+)(?:[._-]Darwin)?\.dmg}i)
+  end
+
   depends_on formula: "botan"
   depends_on formula: "json-c"
   depends_on formula: "pass"
