@@ -1,6 +1,6 @@
 cask "keepassxc@snapshot" do
-  version "2.8.0,304185"
-  sha256 "207b66721310dfeed5eb57a1b1e0dde8ea3d8c4d056126485454e52a687d8929"
+  version "2.8.0,305576"
+  sha256 "a60b72e000fdf211285d47e64468a6eba97f9fef84e0870b95d6b0517d42c2b0"
 
   url "https://snapshot.keepassxc.org/build-#{version.csv.second}/KeePassXC-#{version.csv.first}-snapshot.dmg"
   name "KeePassXC"
