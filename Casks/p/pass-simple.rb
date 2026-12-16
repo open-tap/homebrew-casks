@@ -16,6 +16,7 @@ cask "pass-simple" do
   app "pass-simple.app"
 
   zap trash: [
+    "~/Library/Caches/pass-simple",
     "~/Library/Caches/Pass simple",
     "~/Library/Preferences/com.shemeshg.PassSimple.plist",
   ]
