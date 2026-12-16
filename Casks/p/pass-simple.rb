@@ -7,17 +7,17 @@ cask "pass-simple" do
   desc "GUI for pass cli util"
   homepage "https://sourceforge.net/projects/pass-simple/"
 
-  depends_on macos: :golden_gate
+  depends_on formula: "botan"
+  depends_on formula: "json-c"
   depends_on formula: "pass"
   depends_on formula: "pinentry-mac"
-  depends_on formula: "botan"
-  depends_on formula: "json-c"  
+  depends_on macos: :golden_gate
 
   app "pass-simple.app"
 
   zap trash: [
-    "~/Library/Caches/pass-simple",
     "~/Library/Caches/Pass simple",
+    "~/Library/Caches/pass-simple",
     "~/Library/Preferences/com.shemeshg.PassSimple.plist",
   ]
 end
