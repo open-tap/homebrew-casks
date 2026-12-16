@@ -20,6 +20,10 @@ cask "pass-simple" do
 
   app "pass-simple.app"
 
+  postflight_steps do
+    run "/usr/bin/xattr", args: ["-r", "-d", "com.apple.quarantine", "{{staged_path}}"]
+  end
+
   zap trash: [
     "~/Library/Caches/Pass simple",
     "~/Library/Caches/pass-simple",
