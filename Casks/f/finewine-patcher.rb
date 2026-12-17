@@ -2,10 +2,10 @@ cask "finewine-patcher" do
   version "3.5.0"
   sha256 "90556b97b55b44cdefd4c8d2159af07da0c295981e07f3c4605eb829901b0ad3"
 
-  url "https://github.com/stoicswe/Endfield_FineWine/releases/download/#{version}/FineWine.Patcher.app.zip"
+  url "https://github.com/stoicswe/FineWine/releases/download/#{version}/FineWine.Patcher.app.zip"
   name "FineWine Patcher"
-  desc "Patch CrossOver to run Arknights: Endfield"
-  homepage "https://github.com/stoicswe/Endfield_FineWine"
+  desc "Gaming oriented CrossOver patcher"
+  homepage "https://github.com/stoicswe/FineWine"
 
   livecheck do
     url :url
@@ -28,7 +28,7 @@ cask "finewine-patcher" do
   ]
 
   caveats <<~EOS
-    Running Arknights: Endfield requires a licensed installation of CrossOver.
+    This patcher requires a licensed installation of CrossOver.
     This patcher currently targets CrossOver 26.3.0; other versions may not work.
     Rosetta 2 is required to run the bundled Wine modules.
   EOS
