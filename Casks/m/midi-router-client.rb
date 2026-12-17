@@ -37,5 +37,6 @@ cask "midi-router-client" do
     "~/Library/Preferences/com.electron.midi-router-client.plist",
     "~/Library/Preferences/com.shemeshg.MidiRouter.plist",
     "~/Library/Preferences/com.shemeshg.midirouterclient.midi-router-client.plist",
+    "~/Library/Preferences/com.shemeshg.MidiRouterClient.plist",
   ]
 end
