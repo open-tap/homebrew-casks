@@ -10,3 +10,4 @@
 * [Yukai Chou](https://github.com/muzimuzhi)
 * [Fidel Yin](https://github.com/Fidelxyz)
 * [TradeSpite](https://github.com/tradespite)
+* [shemeshg](https://github.com/shemeshg)
