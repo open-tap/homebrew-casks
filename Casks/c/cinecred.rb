@@ -2,10 +2,10 @@ cask "cinecred" do
   arch arm: "arm64", intel: "x86_64"
   url_end = on_system_conditional macos: "pkg", linux: "appimage"
 
-  version "1.9.1"
-  sha256 arm:          "3badb6184c9d2b2eb7586682aa4ae0fa9285950b9458309f0bf43fc439c341be",
-         intel:        "c53ad6f61ca2131b44483eaa215875f04af2ceee54589f3809666e419fe78b2d",
-         x86_64_linux: "13e93988e949c1ee34b4e6fc484516bd4f271094a77cfd4b66348ed1658c175c"
+  version "1.9.2"
+  sha256 arm:          "1adbf4c9e20d613208b922b8134352a262413f805a4bd37e385cad58fc941d9e",
+         intel:        "1b43fe9bc115e19e1a50462a21d7ef2c3faaea223496203ff870cf40aa4028ae",
+         x86_64_linux: "5c4ecbc053ed85f36ee11490412a4fd2f6115d0cb1d2f34a05870e025cb007d0"
 
   on_macos do
     pkg "cinecred-#{version}-#{arch}.pkg"
