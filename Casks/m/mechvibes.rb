@@ -3,10 +3,10 @@ cask "mechvibes" do
   os macos: "-macos"
   url_end = on_system_conditional macos: "dmg", linux: "AppImage"
 
-  version "3.5.12"
-  sha256 arm:          "fe1a42047dcaf57ca203272fda0305ccb9bb998ae15a6e4b8eb82b482fa24949",
-         intel:        "78aaff68ac91b77f7fc14792062b1eeecea8b74e0b290b0dcfec1d01535c3191",
-         x86_64_linux: "bfa254a1156166416b800f9b57ce0e0d49aa7bab356fc7f24a252c54122d3961"
+  version "3.5.13"
+  sha256 arm:          "e106a3c9579d83ea94358b3d5844cd495cd00bc877d4b2b4697b35855773e186",
+         intel:        "45d0c366913ac05fbd025bd5607c0cef8c73f484d47b36c5d622e2d61be2ca89",
+         x86_64_linux: "3996e311aa2afc7566252aee57776bf5ff5957a1d04a04582c02ddcb7320b91e"
 
   on_macos do
     app "Mechvibes.app"
