@@ -1,6 +1,6 @@
 cask "finewine-patcher" do
-  version "3.5.1"
-  sha256 "2f17d42cf5f7f53c546a2c40d76c006baf0ae0ea3d6da84377f83c9e3a566701"
+  version "3.5.2"
+  sha256 "357d00defe91e931a9e60dff36cf75bb349e092ca6bfcce38a3396d7313cf707"
 
   url "https://github.com/stoicswe/FineWine/releases/download/#{version}/FineWine.Patcher.app.zip"
   name "FineWine Patcher"
