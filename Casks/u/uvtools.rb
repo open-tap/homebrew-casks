@@ -27,6 +27,12 @@ cask "uvtools" do
   on_linux do
     app_image "UVtools_linux-#{arch}_v#{version}.AppImage",
               target: "UVtools.AppImage"
+
+    zap trash: [
+      "~/.cache/UVtools",
+      "~/.config/UVtools",
+      "~/.local/share/UVtools",
+    ]
   end
 
   url "https://github.com/sn4k3/UVtools/releases/download/v#{version}/UVtools_#{os}-#{arch}_v#{version}.#{url_end}"
