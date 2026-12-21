@@ -1,9 +1,9 @@
 cask "radarr" do
   arch arm: "arm64", intel: "x64"
 
-  version "7.0.3.10918"
-  sha256 arm:   "11eb85253a96940fc34c112ec609f3df6f12c7f4b82530ad30c85eb4ef2368d9",
-         intel: "3316b448fd96c541b2e42448ed28df80ebc73b6d504e0d89e7845bffcef03178"
+  version "7.1.2.11103"
+  sha256 arm:   "8f7f75ec88ab17b697dafeb1ec5d627c1ce10bb69b26c7c060721413af9d82bd",
+         intel: "bda9e26574548e87f1ec7611e8360670b71b151e568d60afe3fa8b766036ebf2"
 
   url "https://github.com/Radarr/Radarr/releases/download/v#{version}/Radarr.master.#{version}.osx-app-core-#{arch}.zip"
   name "Radarr"
