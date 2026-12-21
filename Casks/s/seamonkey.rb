@@ -112,6 +112,8 @@ cask "seamonkey" do
   postflight_steps do
     run "/usr/bin/xattr", args: ["-r", "-d", "com.apple.quarantine", "{{staged_path}}"]
   end
+  
+  uninstall quit: "org.mozilla.seamonkey"
 
   zap trash: [
     "~/Library/Application Support/SeaMonkey",
