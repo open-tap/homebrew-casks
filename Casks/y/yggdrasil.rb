@@ -28,6 +28,7 @@ cask "yggdrasil" do
 
   zap delete: [
     "/etc/yggdrasil.conf",
+    "/Library/LaunchDaemons/yggdrasil.plist",
     "/Library/Preferences/Yggdrasil",
   ]
 end
