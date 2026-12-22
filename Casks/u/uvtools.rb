@@ -3,11 +3,11 @@ cask "uvtools" do
   os macos: "osx", linux: "linux"
   url_end = on_system_conditional macos: "zip", linux: "AppImage"
 
-  version "7.2.1"
-  sha256 arm:          "3fd08607ec43f117ba7c06a2d6af29af5e2d030f7a6bded8240554c8bf6d7318",
-         intel:        "d986f3b93c226e798784865bfa0560b2839474747a6accc922ad9a6296cd2899",
-         arm64_linux:  "49185e9c9b933877f40eb79a3ec6aecd0adec8d7b824460844e714519fb7ed2d",
-         x86_64_linux: "4824a607676a869f740237129b10f89bcd7a31439dce3d76a477ee156655b370"
+  version "7.2.3"
+  sha256 arm:          "45d6e4ad5e98bbb4f6daf4a86babf3b11b3dc9babead3ceb3f384dbd5e40432e",
+         intel:        "f84969cb8cb5fb3ecf0e1ed18cbd777be3f3a9ce5fb2e3b47a11c94aada1b48d",
+         arm64_linux:  "a425c214c473ad5fc35393eaa86c11ba411e833f81660187bc4ec6eb30dc912c",
+         x86_64_linux: "614ae4a2290442ef8b17750ccfea04b7bb5e83054f7fb1af2135b5d26142595b"
 
   on_macos do
     depends_on macos: :ventura
@@ -27,6 +27,12 @@ cask "uvtools" do
   on_linux do
     app_image "UVtools_linux-#{arch}_v#{version}.AppImage",
               target: "UVtools.AppImage"
+
+    zap trash: [
+      "~/.cache/UVtools",
+      "~/.config/UVtools",
+      "~/.local/share/UVtools",
+    ]
   end
 
   url "https://github.com/sn4k3/UVtools/releases/download/v#{version}/UVtools_#{os}-#{arch}_v#{version}.#{url_end}"
