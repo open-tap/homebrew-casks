@@ -18,13 +18,15 @@ cask "prowlarr" do
   end
 
   auto_updates true
-  depends_on :macos
+  depends_on macos: :monterey
 
   app "Prowlarr.app"
 
   postflight_steps do
     run "/usr/bin/xattr", args: ["-r", "-d", "com.apple.quarantine", "{{staged_path}}"]
   end
+
+  uninstall quit: "com.osx.prowlarr.com"
 
   zap trash: "~/.config/Prowlarr"
 end
