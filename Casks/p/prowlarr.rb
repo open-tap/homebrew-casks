@@ -1,9 +1,9 @@
 cask "prowlarr" do
   arch arm: "arm64", intel: "x64"
 
-  version "3.1.0.5799"
-  sha256 arm:   "7df80b443ea245886fc07fa5b9ed469661a3914e1220db02707199531113849b",
-         intel: "032471baec6e096c82d8fb430047ff29248f59752b27174d4461acad120d87aa"
+  version "3.2.1.5871"
+  sha256 arm:   "941f2d02aa4bff3199e94bcd3c220ca62edacaf8122ce3d525063afd1cdab71e",
+         intel: "d631a586a1b0387e88f08efa4ad9da832fa1a5831d427560f68800797d205c10"
 
   url "https://github.com/Prowlarr/Prowlarr/releases/download/v#{version}/Prowlarr.master.#{version}.osx-app-core-#{arch}.zip"
   name "Prowlarr"
