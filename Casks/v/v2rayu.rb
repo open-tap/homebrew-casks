@@ -27,9 +27,10 @@ cask "v2rayu" do
   end
 
   uninstall launchctl: [
-    "yanue.v2rayu.http",
-    "yanue.v2rayu.v2ray-core",
-  ]
+              "yanue.v2rayu.http",
+              "yanue.v2rayu.v2ray-core",
+            ],
+            quit:      "net.yanue.V2rayU"
 
   zap trash: [
     "~/.V2rayU",
