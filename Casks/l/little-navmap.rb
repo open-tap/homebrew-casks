@@ -16,6 +16,11 @@ cask "little-navmap" do
     run "/usr/bin/xattr", args: ["-r", "-d", "com.apple.quarantine", "{{staged_path}}"]
   end
 
+  uninstall quit: [
+    "com.yourcompany.littlenavconnect",
+    "com.yourcompany.littlenavmap",
+  ]
+
   zap trash: [
     "~/.config/ABarthel",
     "~/Library/Saved Application State/com.yourcompany.littlenavmap.savedState",
