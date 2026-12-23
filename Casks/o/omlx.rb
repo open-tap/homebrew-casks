@@ -25,9 +25,9 @@ cask "omlx" do
   uninstall quit: "app.omlx"
 
   zap trash: [
-    "~/.omlx",
-    "~/Library/Application Support/oMLX",
-    "~/Library/Caches/app.omlx",
-    "~/Library/HTTPStorages/app.omlx",
-  ]
+        "~/Library/Application Support/oMLX",
+        "~/Library/Caches/app.omlx",
+        "~/Library/HTTPStorages/app.omlx",
+      ],
+      rmdir: "~/.omlx"
 end
