@@ -28,5 +28,8 @@ cask "prowlarr" do
 
   uninstall quit: "com.osx.prowlarr.com"
 
-  zap trash: "~/.config/Prowlarr"
+  zap trash: [
+    "~/.config/Prowlarr",
+    "~/Library/Application Support/Prowlarr",
+  ]
 end
