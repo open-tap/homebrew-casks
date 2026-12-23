@@ -27,7 +27,6 @@ cask "little-navmap" do
   ]
 
   caveats do
-    requires_rosetta
     <<~EOS
       "The X-Plane plugin will be at #{staged_path} after installation."
     EOS
