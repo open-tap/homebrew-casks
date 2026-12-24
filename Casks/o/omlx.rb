@@ -1,6 +1,6 @@
 cask "omlx" do
-  version "0.8.7"
-  sha256 "61cf3c0fceaf49dd9e0c212b01eec222296379a932f7f8014a0f96d7fa3d6131"
+  version "0.8.9"
+  sha256 "a8d48a76ebf0253cea0bbca61ebe8d3c39af0c19877b63ffca7676080a6264f9"
 
   url "https://github.com/jundot/omlx/releases/download/v#{version}/oMLX-#{version}-macos26-27.dmg"
   name "oMLX"
@@ -24,5 +24,10 @@ cask "omlx" do
 
   uninstall quit: "app.omlx"
 
-  # zap trash: []
+  zap trash: [
+        "~/Library/Application Support/oMLX",
+        "~/Library/Caches/app.omlx",
+        "~/Library/HTTPStorages/app.omlx",
+      ],
+      rmdir: "~/.omlx"
 end
