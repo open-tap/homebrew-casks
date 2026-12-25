@@ -1,9 +1,9 @@
 cask "spotube" do
   arch arm: "apple-silicon", intel: "intel"
 
-  version "6.2.0"
-  sha256 arm:   "fa4d430bbcc32f6eadfd2f4ef265fcc6960873cd82798bf380c37206ce2b53f3",
-         intel: "c9d8ff6867ea2704a88dcbebce82ccdf3afcd174c2143740f6e0cfc2f68bb41b"
+  version "6.3.0"
+  sha256 arm:   "e74716cd9936ef6ca4e5775ed9a0ab80fd32f27634bf608897d7805d250eac14",
+         intel: "ade9a09ab3ae59f9b654c511e3188846c15c308dcf4d68b534c42f9bdb5f1bfd"
 
   url "https://github.com/team-spotube/spotube/releases/download/v#{version}/Spotube-macos-#{arch}.dmg"
   name "Spotube"
