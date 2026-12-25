@@ -32,6 +32,8 @@ cask "openmw" do
     run "/usr/bin/xattr", args: ["-r", "-d", "com.apple.quarantine", "{{staged_path}}"]
   end
 
+  uninstall quit: "org.openmw.openmw"
+
   zap trash: [
     "~/Library/Application Support/openmw",
     "~/Library/Preferences/openmw",
