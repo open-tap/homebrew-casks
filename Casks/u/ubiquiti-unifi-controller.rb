@@ -31,6 +31,7 @@ cask "ubiquiti-unifi-controller" do
     "~/Library/Application Support/UniFi",
     "~/Library/Saved Application State/com.ubnt.UniFi-Discover.savedState",
     "~/Library/Saved Application State/com.ubnt.UniFi.savedState",
+    "~/Library/UnifiedAssetFramework",
   ]
 
   caveats do
