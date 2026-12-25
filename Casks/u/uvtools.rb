@@ -3,11 +3,11 @@ cask "uvtools" do
   os macos: "osx", linux: "linux"
   url_end = on_system_conditional macos: "zip", linux: "AppImage"
 
-  version "7.2.3"
-  sha256 arm:          "45d6e4ad5e98bbb4f6daf4a86babf3b11b3dc9babead3ceb3f384dbd5e40432e",
-         intel:        "f84969cb8cb5fb3ecf0e1ed18cbd777be3f3a9ce5fb2e3b47a11c94aada1b48d",
-         arm64_linux:  "a425c214c473ad5fc35393eaa86c11ba411e833f81660187bc4ec6eb30dc912c",
-         x86_64_linux: "614ae4a2290442ef8b17750ccfea04b7bb5e83054f7fb1af2135b5d26142595b"
+  version "7.2.4"
+  sha256 arm:          "b4bd6425ed97f052a0eae7d8f043bdf69da8faf5efbd20189fd8726e5264f18e",
+         intel:        "e6dcd854efca54193addf85e644e52e2b349ea71a97eb1114987c69902f882bd",
+         arm64_linux:  "8d8684225e95f0e654022c38e9cb1f348e7f02f697c42bd7d70eba3b0f8268b1",
+         x86_64_linux: "ba5ba990d67b366e4d35d9a9de7b4d9f88899163415e882da44cf0da66e9ac10"
 
   on_macos do
     depends_on macos: :ventura
