@@ -20,22 +20,35 @@ cask "ghdl" do
     arch arm: "aarch64", intel: "x86_64"
 
     on_arm do
-      version "6.0.0"
-
       on_sonoma do
+        version "6.0.0"
         macos_version = 14
 
         sha256 "9cb3ccc09ca95f37c88bb757b3da7415ce5efede51e136e0262c74f3f99c2245"
+
+        livecheck do
+          skip "Legacy version"
+        end
       end
       on_sequoia :or_newer do
-        macos_version = 15
+        version "6.1.0"
 
-        sha256 "69beb5913a490b5971980bd045af6a63b6f52e861b444fa990bffac436587478"
-      end
+        on_sequoia do
+          macos_version = 15
 
-      livecheck do
-        url :url
-        strategy :github_latest
+          sha256 "9defba7b07521294246e0623f63b7c68400c20043522f0521caa11cd55098db0"
+        end
+
+        on_tahoe :or_newer do
+          macos_version = 26
+
+          sha256 "f5bcae9dd66d88b6eef8f84d8b09cb418062edbf3663e53685b0b49238662b05"
+        end
+
+        livecheck do
+          url :url
+          strategy :github_latest
+        end
       end
     end
     on_intel do
