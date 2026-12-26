@@ -42,6 +42,8 @@ cask "asix-ax88179" do
               "com.mygreatcompany.pkg.AX88179A772DDEXTAPPUninistaller",
             ]
 
+  zap :not_required
+
   caveats do
     reboot
   end
