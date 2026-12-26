@@ -1,6 +1,6 @@
 cask "asix-ax88179" do
-  version "2.5.0,1951"
-  sha256 "616fc388b5a10462f9aa5b1780fb86bc7230a40431da4a287cffd5fbcacc47b0"
+  version "2.6.0,1951"
+  sha256 "d4a7bb5d7fc827a70a96ecfba9fabf58e3f6c8130bdbc1dfc0c01dd36eb89815"
 
   url "https://www.asix.com.tw/en/support/download/file/#{version.csv.second}"
   name "AX88179"
@@ -41,6 +41,8 @@ cask "asix-ax88179" do
               "com.mygreatcompany.pkg.AX88179178A",
               "com.mygreatcompany.pkg.AX88179A772DDEXTAPPUninistaller",
             ]
+
+  zap :not_required
 
   caveats do
     reboot
