@@ -42,6 +42,8 @@ cask "librecad" do
     run "/usr/bin/xattr", args: ["-r", "-d", "com.apple.quarantine", "{{staged_path}}"]
   end
 
+  uninstall quit: "com.yourcompany.LibreCAD"
+
   zap trash: [
     "~/Library/Application Support/LibreCAD",
     "~/Library/Preferences/com.librecad.LibreCAD.plist",
