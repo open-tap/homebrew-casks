@@ -18,7 +18,7 @@ cask "asix-ax88179" do
   end
 
   depends_on macos: :monterey
-  container nested: "ASIX_USB_Device_Installer_v#{version.csv.first}/ASIX_USB_Device_Installer_v#{version.csv.first}.dmg"
+  container nested: "ASIX_USB_Device_Installer_macOS_12_above_Driver_v#{version.csv.first}/ASIX_USB_Device_Installer_v#{version.csv.first}.dmg"
 
   rename "ASIX_USB_Device_Un*.pkg", "AX88179_178A_Uninstall.pkg"
 
