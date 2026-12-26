@@ -1,5 +1,5 @@
 cask "rar" do
-  arch arm: "arm", intel: "x64"
+  arch arm: "arm64", intel: "x64"
 
   on_arm do
     version "7.30"
