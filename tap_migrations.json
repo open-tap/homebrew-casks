@@ -1,9 +1,9 @@
 {
-  "nrfutil": "homebrew/cask",
-  "kindle-comic-converter": "homebrew/cask",
   "dmenu-mac": "homebrew/cask",
-  "tritium": "homebrew/cask",
+  "exist-db": "homebrew/cask",
+  "kindle-comic-converter": "homebrew/cask",
+  "nrfutil": "homebrew/cask",
   "ntfstool": "homebrew/cask",
   "secure-pipes": "homebrew/cask",
-  "exist-db": "homebrew/cask"
+  "tritium": "homebrew/cask"
 }
