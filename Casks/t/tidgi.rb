@@ -28,13 +28,6 @@ cask "tidgi" do
   uninstall quit: "com.tidgi"
 
   zap trash: [
-    "~/Library/Application Support/TidGi",
-    "~/Library/Caches/com.tidgi.app",
-    "~/Library/Caches/com.tidgi.app.ShipIt",
-    "~/Library/Preferences/com.tidgi.app.plist",
-    "~/Library/Preferences/com.tidgi.plist",
-    "~/Library/Saved Application State/com.microsoft.VSCode.savedState",
-  zap trash: [
     "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.tidgi.sfl*",
     "~/Library/Application Support/TidGi",
     "~/Library/Caches/com.tidgi.app",
