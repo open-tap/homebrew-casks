@@ -1,6 +1,6 @@
 cask "animeflow" do
-  version "2.8.1"
-  sha256 "f8ea3758f5371a4d4d0f9e0add8ec32715e8af379b208c332a795e95c002b47a"
+  version "2.8.2"
+  sha256 "7bebfc6d8f65555a7a1154b3a30f67d106c1e3cb55e1f30efe9575280766b0e4"
 
   url "https://github.com/openAnimeFlow/AnimeFlow/releases/download/v#{version}/AnimeFlow-macos-#{version}.dmg"
   name "AnimeFlow"
