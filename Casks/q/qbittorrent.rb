@@ -59,4 +59,6 @@ cask "qbittorrent" do
     "c0re100-qbittorrent",
     "qbittorrent@lt20",
   ]
+
+  uninstall quit: "org.qbittorrent.qBittorrent"
 end
