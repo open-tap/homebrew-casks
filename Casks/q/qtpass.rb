@@ -18,6 +18,7 @@ cask "qtpass" do
   uninstall quit: "org.qtpass"
 
   zap trash: [
+    "~/Library/Preferences/com.ijhack.QtPass.plist",
     "~/Library/Preferences/org.ijhack.QtPass.plist",
     "~/Library/Saved Application State/org.qtpass.savedState",
   ]
