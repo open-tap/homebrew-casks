@@ -1,6 +1,6 @@
 cask "qtpass" do
-  version "1.8.5"
-  sha256 "0fa308d5354128c941a72e7ab0eecd03a6ad7a905edf825a9e5fc80221044186"
+  version "1.8.6"
+  sha256 "f7aa11c449c1e0f93c5aecde2c98b6e660466bca4de0f5c9321875df5d557d50"
 
   url "https://github.com/IJHack/qtpass/releases/download/v#{version}/qtpass-#{version}.dmg"
   name "QtPass"
@@ -18,6 +18,7 @@ cask "qtpass" do
   uninstall quit: "org.qtpass"
 
   zap trash: [
+    "~/Library/Preferences/com.ijhack.QtPass.plist",
     "~/Library/Preferences/org.ijhack.QtPass.plist",
     "~/Library/Saved Application State/org.qtpass.savedState",
   ]
