@@ -8,8 +8,8 @@ cask "deadbeef@nightly" do
   homepage "https://deadbeef.sourceforge.io/"
 
   livecheck do
-    url "https://sourceforge.net/projects/deadbeef/rss?path=/Builds"
-    regex(%r{url=.*?/v?(\d+(?:\.\d+)+)/macOS/deadbeef[._-]?v?\d+(?:\.\d+)+-macos-universal\.zip}i)
+    url "https://deadbeef.sourceforge.io/download.html"
+    regex(%r{href=.*?/v?(\d+(?:\.\d+)+)/macOS/deadbeef[._-]?v?\d+(?:\.\d+)+-macos-universal\.zip}i)
   end
 
   depends_on :macos
@@ -21,6 +21,7 @@ cask "deadbeef@nightly" do
   end
 
   zap trash: [
+    "~/Library/Application Support/Deadbeef",
     "~/Library/Preferences/com.deadbeef.deadbeef.plist",
     "~/Library/Preferences/deadbeef",
     "~/Library/Saved Application State/com.deadbeef.deadbeef.savedState",
