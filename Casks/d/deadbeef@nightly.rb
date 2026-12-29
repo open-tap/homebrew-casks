@@ -1,13 +1,18 @@
 cask "deadbeef@nightly" do
-  version :latest
-  sha256 :no_check
+  version "1.10.4"
+  sha256 "ebc89823695322850b26575bb469b235f8d98aab12e54952c096b5f792f03531"
 
-  url "https://downloads.sourceforge.net/deadbeef/travis/macOS/master/deadbeef-devel-macos-universal.zip"
+  url "https://downloads.sourceforge.net/deadbeef/Builds/#{version}/macOS/deadbeef-#{version}-macos-universal.zip"
   name "DeaDBeeF"
   desc "Modular audio player"
   homepage "https://deadbeef.sourceforge.io/"
 
   depends_on :macos
+
+  livecheck do
+    url "https://sourceforge.net/projects/deadbeef/rss?path=/Builds"
+    regex(%r{url=.*?/v?(\d+(?:\.\d+)+)/macOS/deadbeef[._-]?v?\d+(?:\.\d+)+-macos-universal\.zip}i)
+  end
 
   app "DeaDBeeF.app"
 
