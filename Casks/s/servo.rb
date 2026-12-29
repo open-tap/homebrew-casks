@@ -24,5 +24,9 @@ cask "servo" do
     run "/usr/bin/xattr", args: ["-r", "-d", "com.apple.quarantine", "{{staged_path}}"]
   end
 
-  zap trash: "~/Library/Application Support/Servo"
+  zap trash: [
+    "~/Library/Application Support/Servo",
+    "~/Library/Application Support/servoshell",
+    "~/Library/Caches/servoshell",
+  ]
 end
