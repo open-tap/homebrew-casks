@@ -7,12 +7,12 @@ cask "deadbeef@nightly" do
   desc "Modular audio player"
   homepage "https://deadbeef.sourceforge.io/"
 
-  depends_on :macos
-
   livecheck do
     url "https://sourceforge.net/projects/deadbeef/rss?path=/Builds"
     regex(%r{url=.*?/v?(\d+(?:\.\d+)+)/macOS/deadbeef[._-]?v?\d+(?:\.\d+)+-macos-universal\.zip}i)
   end
+
+  depends_on :macos
 
   app "DeaDBeeF.app"
 
