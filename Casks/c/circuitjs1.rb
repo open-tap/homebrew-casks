@@ -25,6 +25,7 @@ cask "circuitjs1" do
   end
 
   zap trash: [
+    "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.falstad.circuitjs1.sfl*",
     "~/Library/Preferences/com.falstad.CircuitJS1.plist",
     "~/Library/Saved Application State/com.falstad.CircuitJS1.savedState",
   ]
