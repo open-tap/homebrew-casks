@@ -8,8 +8,9 @@ cask "deadbeef@nightly" do
   homepage "https://deadbeef.sourceforge.io/"
 
   livecheck do
-    url "https://deadbeef.sourceforge.io/download.html"
-    regex(%r{href=.*?/v?(\d+(?:\.\d+)+)/macOS/deadbeef[._-]?v?\d+(?:\.\d+)+-macos-universal\.zip}i)
+    url "https://sourceforge.net/projects/deadbeef/rss?path=/Builds/master/macOS"
+    regex(/deadbeef[._-]v?(\d+(?:\.\d+)+(?:-alpha)?)[._-]macos[._-]universal\.zip/i)
+    strategy :page_match
   end
 
   depends_on :macos
