@@ -1,6 +1,6 @@
 cask "deadbeef@nightly" do
-  version "1.10.4"
-  sha256 "ebc89823695322850b26575bb469b235f8d98aab12e54952c096b5f792f03531"
+  version "1.11.1-alpha"
+  sha256 "cbc497054e226315c3e99d493cb10db6e5f455f6943d0da6e6f9579ff4de668c"
 
   url "https://downloads.sourceforge.net/deadbeef/Builds/#{version}/macOS/deadbeef-#{version}-macos-universal.zip"
   name "DeaDBeeF"
