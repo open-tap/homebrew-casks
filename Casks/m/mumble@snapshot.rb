@@ -21,6 +21,8 @@ cask "mumble@snapshot" do
     run "/usr/bin/xattr", args: ["-r", "-d", "com.apple.quarantine", "{{staged_path}}"]
   end
 
+  uninstall quit: "mumble-client"
+
   zap trash: [
     "/Library/ScriptingAdditions/MumbleOverlay.osax",
     "~/Library/Application Support/Mumble",
