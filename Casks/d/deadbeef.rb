@@ -1,4 +1,4 @@
-cask "deadbeef@stable" do
+cask "deadbeef" do
   version "1.10.4"
   sha256 "ebc89823695322850b26575bb469b235f8d98aab12e54952c096b5f792f03531"
 
