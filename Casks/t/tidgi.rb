@@ -1,9 +1,9 @@
 cask "tidgi" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.20.0"
-  sha256 arm:   "d6936f2f86514bcd68045f7a69d5b4294511790bd903bd6dc12fa9a1582bfed3",
-         intel: "87b3c909f84ee44dc99ab0d2c934ca92ea46c2dd8363fba8b4355ff78b88d127"
+  version "0.22.0"
+  sha256 arm:   "f3e15cea89d1a94f6ffe786a98e21960591217d6119fef9388ca964a20d00aff",
+         intel: "1fc8ac108a69eddf47145319a4b882cfbb31a7206bda8a4b0572a1e4e90ae670"
 
   base_version = version.split("-").first
   url "https://github.com/tiddly-gittly/TidGi-Desktop/releases/download/v#{version}/TidGi-darwin-#{arch}-#{base_version}.zip"
