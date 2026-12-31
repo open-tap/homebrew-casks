@@ -13,7 +13,7 @@ cask "deadbeef@nightly" do
     strategy :page_match
   end
 
-  depends_on :macos
+  depends_on macos: :monterey
 
   app "DeaDBeeF.app"
 
