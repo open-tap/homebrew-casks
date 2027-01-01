@@ -23,6 +23,7 @@ cask "textadept" do
 
   zap trash: [
     "~/.textadept",
+    "~/Library/Preferences/com.textadept.plist"
     "~/Library/Saved Application State/com.textadept.savedState",
   ]
 end
