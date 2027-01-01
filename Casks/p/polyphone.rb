@@ -44,11 +44,13 @@ cask "polyphone" do
 
   depends_on :macos
 
-  app "polyphone.app"
+  app "Polyphone.app"
 
   postflight_steps do
     run "/usr/bin/xattr", args: ["-r", "-d", "com.apple.quarantine", "{{staged_path}}"]
   end
+
+  uninstall quit: "fr.polyphone.Polyphone"
 
   zap trash: [
     "~/Library/Preferences/com.polyphone.Polyphone.plist",
