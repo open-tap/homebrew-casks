@@ -1,5 +1,5 @@
 cask "megazeux" do
-  version "2.93d"
+  version "2.93e"
   sha256 :no_check
 
   url "https://www.digitalmzx.com/download.php?latest=osx"
@@ -15,11 +15,12 @@ cask "megazeux" do
   depends_on :macos
 
   app "MegaZeux.app"
-  artifact "Documentation", target: "~/Library/Application Support/MegaZeux/Documentation"
 
   postflight_steps do
     run "/usr/bin/xattr", args: ["-r", "-d", "com.apple.quarantine", "{{staged_path}}"]
   end
+
+  uninstall quit: "net.digitalmzx.MegaZeux"
 
   zap trash: [
     "~/.megazeux-config",
