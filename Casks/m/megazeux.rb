@@ -20,6 +20,8 @@ cask "megazeux" do
     run "/usr/bin/xattr", args: ["-r", "-d", "com.apple.quarantine", "{{staged_path}}"]
   end
 
+  uninstall quit: "net.digitalmzx.MegaZeux"
+
   zap trash: [
     "~/.megazeux-config",
     "~/Library/Application Support/MegaZeux",
