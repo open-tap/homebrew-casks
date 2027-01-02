@@ -15,7 +15,6 @@ cask "megazeux" do
   depends_on :macos
 
   app "MegaZeux.app"
-  artifact "Documentation", target: "~/Library/Application Support/MegaZeux/Documentation"
 
   postflight_steps do
     run "/usr/bin/xattr", args: ["-r", "-d", "com.apple.quarantine", "{{staged_path}}"]
