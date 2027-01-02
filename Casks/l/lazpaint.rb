@@ -27,8 +27,4 @@ cask "lazpaint" do
     "~/Library/HTTPStorages/com.company.lazpaint",
     "~/Library/Saved Application State/com.company.lazpaint.savedState",
   ]
-
-  caveats do
-    requires_rosetta
-  end
 end
