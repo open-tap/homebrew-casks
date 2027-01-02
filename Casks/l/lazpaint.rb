@@ -1,6 +1,6 @@
 cask "lazpaint" do
-  version "7.3"
-  sha256 "eaac2b5776ad229a0f4496c407d4cf648dcc36626f2574486f0528916aa7a61c"
+  version "7.4"
+  sha256 "752813dd54cdf368ebead041b3479f9c3fedf69e4b1c6180f619f48e3133c758"
 
   url "https://github.com/bgrabitmap/lazpaint/releases/download/v#{version}/lazpaint#{version}_macos64.dmg"
   name "LazPaint"
@@ -27,8 +27,4 @@ cask "lazpaint" do
     "~/Library/HTTPStorages/com.company.lazpaint",
     "~/Library/Saved Application State/com.company.lazpaint.savedState",
   ]
-
-  caveats do
-    requires_rosetta
-  end
 end
